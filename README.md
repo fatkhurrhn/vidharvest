@@ -1,16 +1,39 @@
-# React + Vite
+# 🌾 VidHarvest
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**VidHarvest** is a simple and powerful multi-platform video downloader that allows users to download videos from popular social media platforms such as YouTube, TikTok, Facebook, and more — quickly and without watermarks.
 
-Currently, two official plugins are available:
+VidHarvest is designed to be fast, lightweight, and easy to use for both developers and regular users.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📥 Download videos from multiple platforms
+- 🚫 Remove watermark (supported platforms)
+- ⚡ Fast and efficient downloading
+- 🌐 Support for popular platforms:
+  - YouTube
+  - TikTok
+  - Facebook
+  - Instagram *(optional if supported)*
+- 🔗 Simple API-based usage
+- 💻 Easy integration into web or mobile applications
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 How It Works
+
+1. Copy the video URL from a supported platform.
+2. Paste the URL into VidHarvest.
+3. VidHarvest processes the link.
+4. Download the video instantly.
+
+---
+
+## 🛠 Tech Stack
+
+This project can be built using:
+
+- **Node.js**
+- **Express.js**
+- **REST API**
